@@ -1,0 +1,5 @@
+bin/
+*.class
+lib/
+.vscode/
+*.zip
